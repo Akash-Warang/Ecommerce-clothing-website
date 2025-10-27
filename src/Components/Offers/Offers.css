@@ -1,0 +1,65 @@
+.offers{
+    width: 60%;
+    height: 60vh;
+    display: flex;
+    margin: 100px auto;
+    margin-bottom: 100px;
+    padding: 70px 150px;
+    background-image: linear-gradient(180deg,rgb(17, 53, 92),rgb(36, 95, 157),rgb(165, 196, 229));
+
+}
+
+.offers-left{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.offers-left h1{
+    color: skyblue;
+    text-shadow: 4px 4px rgb(2, 2, 17); /*edit*/
+    font-size: 70px;
+    font-weight: 600;
+}
+
+.offers-left p{
+    color: black;
+    font-size: 22px;
+    font-weight: 600;
+
+}
+
+.offers-left button{
+    width: 280px;
+    height: 70px;
+    border-radius: 30px;
+    padding: 10px;
+    margin-top: 30px;
+    background-color: rgb(40, 107, 178);
+    box-shadow: 4px 4px black; /*edit*/
+    color: white;
+    border: none;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.offers-left button:hover{
+    transform: scale(0.9) ;
+    transition: 0.8s;
+}
+
+.offers-right{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 5px;
+}
+/*edit*/
+.offers-right img{
+    height: 130%;
+    width: 120%;
+    margin-left: 50px;
+    
+}

@@ -1,0 +1,32 @@
+.new-collection{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 10px;
+    height: 100vh;
+}
+.new-collection h1{
+    color: rgb(3, 32, 95);
+    font-size: 50px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+.new-collection hr{
+    width: 550px;
+    height: 6px;
+    border-radius: 40px;
+    background: rgb(194, 17, 17);
+}
+.collection{
+    display: flex;
+    /* align-items: center; */
+    justify-content: center; /*Edit*/
+    justify-content: space-evenly; /*Edit*/
+    margin-top: 50px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.collection-item{
+    display: flex;
+}

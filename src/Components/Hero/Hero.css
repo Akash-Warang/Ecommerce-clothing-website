@@ -1,0 +1,67 @@
+.hero{
+    width: 100%;/* edit */
+    height: 700px; /* edit */
+    background-image: linear-gradient(to left,#946839, rgb(181, 124, 134) ,rgb(241, 234, 234) );
+    display: flex;
+    justify-content: space-between;
+}
+.hero-left-side{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.1;
+    gap: 20px;
+    padding-left: 100px;
+}
+.hero-left-side h3{
+    color: rgb(129, 18, 129); /* edit */
+    font-size: 40px;
+    font-weight: 600;
+}
+.hero-icon p{
+    color:  rgb(129, 18, 129); /* edit */
+    font-size: 80px;
+    font-weight: 700;
+}
+.hero-icon-p{
+    color:  rgb(129, 18, 129); /* edit */
+    font-size: 80px;
+    font-weight: 700;
+}
+.hero-icon{
+    display: flex;
+    align-items: center;
+    gap:20px
+}
+.hero-icon img{
+    width: 105px;
+
+}
+.hero-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 310px;
+    height: 70px;
+    margin-top: 30px;
+    border-radius: 75px;
+    background-color: rgb(230, 130, 147);
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* edit */
+.hero-right-side{
+    display: flex;
+    align-items: end;
+    justify-content: end;
+}
+
+/* edit */
+.hero-right-side img{
+    height: 100%;
+    
+}
